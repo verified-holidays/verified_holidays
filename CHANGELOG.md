@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.8](https://github.com/verified-holidays/verified_holidays/compare/verified_holidays/v0.3.7...verified_holidays/v0.3.8) (2026-12-31)
+
+
+### Miscellaneous
+
+* add Ruby 4.1 to test matrix ([#49](https://github.com/verified-holidays/verified_holidays/issues/49)) ([1477394](https://github.com/verified-holidays/verified_holidays/commit/1477394edae15acb8b0f5335b154e90df2f29b3b))
+
 ## [0.3.7](https://github.com/verified-holidays/verified_holidays/compare/verified_holidays/v0.3.6...verified_holidays/v0.3.7) (2026-08-23)
 
 
