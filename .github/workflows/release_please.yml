@@ -36,5 +36,6 @@ jobs:
       - uses: ruby/setup-ruby@34b365e1e32b15356c6b9ac5c747c8bcfc9ffd5b  # v1
         with:
           bundler-cache: true
-          ruby-version: ruby
+          # Ruby 4.1 ships json 3, which breaks sigstore signing (segiddins/protobug#333)
+          ruby-version: "4.0"
       - uses: rubygems/release-gem@e9a6361a0b14562539327c2a02373edc56dd3169  # v1
