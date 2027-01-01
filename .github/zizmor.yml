@@ -1,9 +1,4 @@
 rules:
-  dangerous-triggers:
-    ignore:
-      - labeler.yml
-      - branch_labeler.yml
-      - auto_assign.yml
   cache-poisoning:
     ignore:
       # ruby/setup-ruby bundler-cache on a public repo with branch-scoped caching.
